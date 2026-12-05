@@ -26,32 +26,32 @@
     <message>
         <location filename="../batteryhelper.cpp" line="60"/>
         <source>Lithium ion</source>
-        <translation>Litio-ioia</translation>
+        <translation>Litio-ioizkoa</translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="62"/>
         <source>Lithium polymer</source>
-        <translation>Litio-polimeroa</translation>
+        <translation>Litio-polimerozkoa</translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="64"/>
         <source>Lithium iron phosphate</source>
-        <translation>Litio-burdin fosfatoa</translation>
+        <translation>Litio-burdina-fosfatozkoa</translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="66"/>
         <source>Lead acid</source>
-        <translation>Berun-azido</translation>
+        <translation>Berun-azidozkoa</translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="68"/>
         <source>Nickel cadmium</source>
-        <translation>Nikel-kadmioa</translation>
+        <translation>Nikel-kadmiozkoa</translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="70"/>
         <source>Nickel metal hydride</source>
-        <translation>Nikel-metal hidruroa</translation>
+        <translation>Nikel-metal hidrurozkoa</translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="73"/>
@@ -61,12 +61,12 @@
     <message>
         <location filename="../batteryhelper.cpp" line="82"/>
         <source>Personal Digital Assistant&apos;s battery</source>
-        <translation>Laguntzaile Digital Pertsonalaren bateria</translation>
+        <translation>Laguntzaile digital pertsonalaren bateria</translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="84"/>
         <source>Uninterruptible Power Supply&apos;s battery</source>
-        <translation>Etenik Gabeko Elikatze-Sistemaren bateria</translation>
+        <translation>Etenik gabeko elikatze-iturriko bateria</translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="86"/>
@@ -101,7 +101,7 @@
     <message>
         <location filename="../batteryhelper.cpp" line="98"/>
         <source>Monitor battery</source>
-        <translation>Bateriaren monitorea</translation>
+        <translation>Monitorearen bateria</translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="101"/>
@@ -111,28 +111,28 @@
     <message numerus="yes">
         <location filename="../batteryhelper.cpp" line="111"/>
         <source>%Ln hour(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%Ln ordu</numerusform>
+            <numerusform>%Ln ordu</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="../batteryhelper.cpp" line="112"/>
         <source>%Ln minute(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%Ln minutu</numerusform>
+            <numerusform>%Ln minutu</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="117"/>
         <source>remaining %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 falta</translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="122"/>
         <source>to full %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 erabat kargatzeko</translation>
     </message>
 </context>
 <context>
@@ -140,12 +140,12 @@
     <message>
         <location filename="../batteryinfodialog.ui" line="14"/>
         <source>Dialog</source>
-        <translation type="unfinished"></translation>
+        <translation>Elkarrizketa-koadroa</translation>
     </message>
     <message>
         <location filename="../batteryinfodialog.cpp" line="24"/>
         <source>Battery Info</source>
-        <translation type="unfinished"></translation>
+        <translation>Bateriaren informazioa</translation>
     </message>
 </context>
 <context>
@@ -153,62 +153,62 @@
     <message>
         <location filename="../batteryinfoframe.ui" line="14"/>
         <source>Power Management</source>
-        <translation type="unfinished"></translation>
+        <translation>Energia-kudeaketa</translation>
     </message>
     <message>
         <location filename="../batteryinfoframe.ui" line="53"/>
         <source>Temperature:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tenperatura:</translation>
     </message>
     <message>
         <location filename="../batteryinfoframe.ui" line="63"/>
         <source>Type:</source>
-        <translation type="unfinished"></translation>
+        <translation>Mota:</translation>
     </message>
     <message>
         <location filename="../batteryinfoframe.ui" line="73"/>
         <source>State:</source>
-        <translation type="unfinished"></translation>
+        <translation>Egoera:</translation>
     </message>
     <message>
         <location filename="../batteryinfoframe.ui" line="90"/>
         <source>Energy Full Design:</source>
-        <translation type="unfinished"></translation>
+        <translation>Diseinuko energia osoa:</translation>
     </message>
     <message>
         <location filename="../batteryinfoframe.ui" line="107"/>
         <source>Energy Full:</source>
-        <translation type="unfinished"></translation>
+        <translation>Energia osoa:</translation>
     </message>
     <message>
         <location filename="../batteryinfoframe.ui" line="124"/>
         <source>Energy Now:</source>
-        <translation type="unfinished"></translation>
+        <translation>Uneko energia:</translation>
     </message>
     <message>
         <location filename="../batteryinfoframe.ui" line="141"/>
         <source>Energy rate:</source>
-        <translation type="unfinished"></translation>
+        <translation>Energia-tasa:</translation>
     </message>
     <message>
         <location filename="../batteryinfoframe.ui" line="165"/>
         <source>Technology:</source>
-        <translation type="unfinished"></translation>
+        <translation>Teknologia:</translation>
     </message>
     <message>
         <location filename="../batteryinfoframe.ui" line="182"/>
         <source>Voltage:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tentsioa:</translation>
     </message>
     <message>
         <location filename="../batteryinfoframe.ui" line="192"/>
         <source>Vendor:</source>
-        <translation type="unfinished"></translation>
+        <translation>Hornitzailea:</translation>
     </message>
     <message>
         <location filename="../batteryinfoframe.cpp" line="65"/>
         <source>Empty</source>
-        <translation type="unfinished"></translation>
+        <translation>Hutsik</translation>
     </message>
 </context>
 <context>
@@ -216,40 +216,40 @@
     <message>
         <location filename="../batterywatcher.cpp" line="48"/>
         <source>No battery!</source>
-        <translation type="unfinished"></translation>
+        <translation>Bateriarik ez!</translation>
     </message>
     <message>
         <location filename="../batterywatcher.cpp" line="49"/>
         <source>LXQt could not find data about any battery - monitoring disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>LXQt-ek ezin izan du bateriari buruzko daturik aurkitu; monitorizazioa desgaituta dago</translation>
     </message>
     <message>
         <location filename="../batterywatcher.cpp" line="119"/>
         <source>Power low!</source>
-        <translation type="unfinished"></translation>
+        <translation>Energia gutxi!</translation>
     </message>
     <message numerus="yes">
         <location filename="../batterywatcher.cpp" line="131"/>
         <source>Suspending in %Ln second(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Etendura %Ln segundo barru</numerusform>
+            <numerusform>Etendura %Ln segundo barru</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="../batterywatcher.cpp" line="134"/>
         <source>Hibernating in %Ln second(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Hibernazioa %Ln segundo barru</numerusform>
+            <numerusform>Hibernazioa %Ln segundo barru</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="../batterywatcher.cpp" line="137"/>
         <source>Shutting down in %Ln second(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Itzaltzea %Ln segundo barru</numerusform>
+            <numerusform>Itzaltzea %Ln segundo barru</numerusform>
         </translation>
     </message>
 </context>
@@ -259,24 +259,24 @@
         <location filename="../PowerProfiles.cpp" line="38"/>
         <source>power-saver</source>
         <comment>power-profiles-daemon</comment>
-        <translation type="unfinished"></translation>
+        <translation>energia-aurrezlea</translation>
     </message>
     <message>
         <location filename="../PowerProfiles.cpp" line="39"/>
         <source>balanced</source>
         <comment>power-profiles-daemon</comment>
-        <translation type="unfinished"></translation>
+        <translation>orekatua</translation>
     </message>
     <message>
         <location filename="../PowerProfiles.cpp" line="40"/>
         <source>performance</source>
         <comment>power-profiles-daemon</comment>
-        <translation type="unfinished"></translation>
+        <translation>errendimendua</translation>
     </message>
     <message>
         <location filename="../PowerProfiles.cpp" line="69"/>
         <source>Power profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Energia-profila</translation>
     </message>
 </context>
 <context>
@@ -284,17 +284,17 @@
     <message>
         <location filename="../powerbutton.cpp" line="72"/>
         <source>Power off key action</source>
-        <translation type="unfinished"></translation>
+        <translation>Itzaltzeko botoiaren ekintza</translation>
     </message>
     <message>
         <location filename="../powerbutton.cpp" line="79"/>
         <source>Suspend key action</source>
-        <translation type="unfinished"></translation>
+        <translation>Eteteko botoiaren ekintza</translation>
     </message>
     <message>
         <location filename="../powerbutton.cpp" line="86"/>
         <source>Hibernate key action</source>
-        <translation type="unfinished"></translation>
+        <translation>Hibernatzeko botoiaren ekintza</translation>
     </message>
 </context>
 <context>
@@ -302,18 +302,19 @@
     <message>
         <location filename="../powermanagementd.cpp" line="115"/>
         <source>Power Management</source>
-        <translation type="unfinished"></translation>
+        <translation>Energia-kudeaketa</translation>
     </message>
     <message>
         <location filename="../powermanagementd.cpp" line="116"/>
         <source>You are running LXQt Power Management for the first time.
 You can configure it from settings... </source>
-        <translation type="unfinished"></translation>
+        <translation>LXQt energia-kudeaketa lehen aldiz erabiltzen ari zara.
+Ezarpenetatik konfigura dezakezu... </translation>
     </message>
     <message>
         <location filename="../powermanagementd.cpp" line="117"/>
         <source>Configure...</source>
-        <translation type="unfinished"></translation>
+        <translation>Konfiguratu...</translation>
     </message>
 </context>
 <context>
@@ -321,73 +322,73 @@ You can configure it from settings... </source>
     <message>
         <location filename="../trayicon.cpp" line="70"/>
         <source>Configure</source>
-        <translation type="unfinished"></translation>
+        <translation>Konfiguratu</translation>
     </message>
     <message>
         <location filename="../trayicon.cpp" line="78"/>
         <source>30 minutes</source>
-        <translation type="unfinished"></translation>
+        <translation>30 minutu</translation>
     </message>
     <message>
         <location filename="../trayicon.cpp" line="82"/>
         <source>1 hour</source>
-        <translation type="unfinished"></translation>
+        <translation>Ordu 1</translation>
     </message>
     <message>
         <location filename="../trayicon.cpp" line="86"/>
         <source>2 hours</source>
-        <translation type="unfinished"></translation>
+        <translation>2 ordu</translation>
     </message>
     <message>
         <location filename="../trayicon.cpp" line="90"/>
         <source>3 hours</source>
-        <translation type="unfinished"></translation>
+        <translation>3 ordu</translation>
     </message>
     <message>
         <location filename="../trayicon.cpp" line="94"/>
         <source>4 hours</source>
-        <translation type="unfinished"></translation>
+        <translation>4 ordu</translation>
     </message>
     <message>
         <location filename="../trayicon.cpp" line="99"/>
         <source>Pause idleness checks</source>
-        <translation type="unfinished"></translation>
+        <translation>Eten inaktibotasun-egiaztapenak</translation>
     </message>
     <message>
         <location filename="../trayicon.cpp" line="107"/>
         <location filename="../trayicon.cpp" line="199"/>
         <source>About</source>
-        <translation type="unfinished"></translation>
+        <translation>Honi buruz</translation>
     </message>
     <message>
         <location filename="../trayicon.cpp" line="109"/>
         <source>Disable icon</source>
-        <translation type="unfinished"></translation>
+        <translation>Desgaitu ikonoa</translation>
     </message>
     <message>
         <location filename="../trayicon.cpp" line="168"/>
         <source>Empty</source>
-        <translation type="unfinished"></translation>
+        <translation>Hutsik</translation>
     </message>
     <message>
         <location filename="../trayicon.cpp" line="200"/>
         <source>&lt;p&gt;  &lt;b&gt;LXQt Power Management&lt;/b&gt;&lt;br/&gt;  - Power Management for the LXQt Desktop Environment&lt;/p&gt;&lt;p&gt;  Authors:&lt;br/&gt;  &amp;nbsp; Christian Surlykke, Alec Moskvin&lt;br/&gt;  &amp;nbsp; - and others from the Razor and LXQt projects&lt;/p&gt;&lt;p&gt;  Copyright &amp;copy; 2012-2025&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;  &lt;b&gt;LXQt energia-kudeaketa&lt;/b&gt;&lt;br/&gt;  - LXQt mahaigaineko ingurunearen energia-kudeaketa&lt;/p&gt;&lt;p&gt;  Egileak:&lt;br/&gt;  &amp;nbsp; Christian Surlykke, Alec Moskvin&lt;br/&gt;  &amp;nbsp; - eta Razor eta LXQt proiektuetako beste batzuk&lt;/p&gt;&lt;p&gt;  Copyright &amp;copy; 2012-2025&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../trayicon.cpp" line="218"/>
         <source>LXQt Power Management info</source>
-        <translation type="unfinished"></translation>
+        <translation>LXQt energia-kudeaketari buruzko informazioa</translation>
     </message>
     <message>
         <location filename="../trayicon.cpp" line="219"/>
         <source>The LXQt Power Management tray icon can be (re)enabled in &lt;i&gt;lxqt-config-powermanagement&lt;/i&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>LXQt energia-kudeaketaren erretiluko ikonoa &lt;i&gt;lxqt-config-powermanagement&lt;/i&gt; aplikazioan gaitu (edo berriro gaitu) daiteke</translation>
     </message>
     <message>
         <location filename="../trayicon.cpp" line="221"/>
         <source>Configure now</source>
-        <translation type="unfinished"></translation>
+        <translation>Konfiguratu orain</translation>
     </message>
 </context>
 </TS>

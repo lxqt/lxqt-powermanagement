@@ -336,7 +336,7 @@
     <message>
         <location filename="../helpers.cpp" line="42"/>
         <source>Lock screen</source>
-        <translation>Bloķēt ekrānu</translation>
+        <translation>Slēgt ekrānu</translation>
     </message>
     <message>
         <location filename="../helpers.cpp" line="44"/>

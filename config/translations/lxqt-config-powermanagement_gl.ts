@@ -6,12 +6,12 @@
     <message>
         <location filename="../batterywatchersettings.ui" line="14"/>
         <source>Battery Watcher Settings</source>
-        <translation>Axustes da supervisión da batería</translation>
+        <translation>Configuración do monitor da batería</translation>
     </message>
     <message>
         <location filename="../batterywatchersettings.ui" line="26"/>
         <source>E&amp;nable Battery Watcher</source>
-        <translation>Activar o supervisor da &amp;batería</translation>
+        <translation>&amp;Activar o monitor da batería</translation>
     </message>
     <message>
         <location filename="../batterywatchersettings.ui" line="54"/>
@@ -26,7 +26,7 @@
     <message>
         <location filename="../batterywatchersettings.ui" line="77"/>
         <source>Level is low at:</source>
-        <translation>O nivel está baixo ao:</translation>
+        <translation>O nivel é baixo en:</translation>
     </message>
     <message>
         <location filename="../batterywatchersettings.ui" line="90"/>
@@ -36,7 +36,7 @@
     <message>
         <location filename="../batterywatchersettings.ui" line="111"/>
         <source>Icon:</source>
-        <translation type="unfinished"></translation>
+        <translation>Icona:</translation>
     </message>
     <message>
         <location filename="../batterywatchersettings.ui" line="121"/>
@@ -57,42 +57,42 @@
     <message>
         <location filename="../batterywatchersettings.ui" line="41"/>
         <source>When power is low then:</source>
-        <translation>Cando a carga sexa baixa:</translation>
+        <translation>Cando quede pouca batería:</translation>
     </message>
     <message>
         <location filename="../batterywatchersettings.ui" line="97"/>
         <source>Show icon:</source>
-        <translation>Amosar a icona:</translation>
+        <translation>Mostrar icona:</translation>
     </message>
     <message>
         <location filename="../batterywatchersettings.cpp" line="42"/>
         <source>from theme</source>
         <comment>icons</comment>
-        <translation type="unfinished"></translation>
+        <translation>do tema</translation>
     </message>
     <message>
         <location filename="../batterywatchersettings.cpp" line="43"/>
         <source>Circle</source>
         <comment>icons</comment>
-        <translation type="unfinished"></translation>
+        <translation>Círculo</translation>
     </message>
     <message>
         <location filename="../batterywatchersettings.cpp" line="44"/>
         <source>Circle with percentage</source>
         <comment>icons</comment>
-        <translation type="unfinished"></translation>
+        <translation>Círculo con porcentaxe</translation>
     </message>
     <message>
         <location filename="../batterywatchersettings.cpp" line="45"/>
         <source>Battery with percentage and background</source>
         <comment>icons</comment>
-        <translation type="unfinished"></translation>
+        <translation>Batería con porcentaxe e fondo</translation>
     </message>
     <message>
         <location filename="../batterywatchersettings.cpp" line="46"/>
         <source>Battery with percentage</source>
         <comment>icons</comment>
-        <translation type="unfinished"></translation>
+        <translation>Batería con porcentaxe</translation>
     </message>
     <message>
         <location filename="../batterywatchersettings.cpp" line="127"/>
@@ -110,30 +110,30 @@
     <message>
         <location filename="../idlenesswatchersettings.ui" line="17"/>
         <source>Enab&amp;le Idleness Watcher</source>
-        <translation>Activar o supervisor de &amp;inactividade</translation>
+        <translation>Act&amp;ivar o monitor da inactividade</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="57"/>
         <location filename="../idlenesswatchersettings.ui" line="113"/>
         <location filename="../idlenesswatchersettings.ui" line="179"/>
         <source>Idle time:</source>
-        <translation>Tempo inactivo:</translation>
+        <translation>Tempo de inactividade:</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="150"/>
         <source>Enable Backlight Change</source>
-        <translation type="unfinished"></translation>
+        <translation>Activar o cambio da retroiluminación</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="80"/>
         <location filename="../idlenesswatchersettings.ui" line="133"/>
         <source>Disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Desactivado</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="159"/>
         <source>Backlight (%):</source>
-        <translation type="unfinished"></translation>
+        <translation>Retroiluminación (%):</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="67"/>
@@ -141,7 +141,7 @@
         <location filename="../idlenesswatchersettings.ui" line="186"/>
         <location filename="../idlenesswatchersettings.cpp" line="92"/>
         <source>Minutes:Seconds</source>
-        <translation type="unfinished"></translation>
+        <translation>Minutos:segundos</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="70"/>
@@ -150,64 +150,64 @@
         <location filename="../idlenesswatchersettings.ui" line="130"/>
         <location filename="../idlenesswatchersettings.ui" line="189"/>
         <source>mm:ss</source>
-        <translation type="unfinished"></translation>
+        <translation>mm:ss</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="223"/>
         <source>Check backlight</source>
-        <translation type="unfinished"></translation>
+        <translation>Comprobar a retroiluminación</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="213"/>
         <source>On battery discharging </source>
-        <translation type="unfinished"></translation>
+        <translation>Ao descargarse a batería </translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="26"/>
         <source>On AC</source>
-        <translation type="unfinished"></translation>
+        <translation>Con alimentación de CA</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="38"/>
         <location filename="../idlenesswatchersettings.ui" line="103"/>
         <source>When idle:</source>
-        <translation type="unfinished"></translation>
+        <translation>Cando estea inactivo:</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="87"/>
         <location filename="../idlenesswatchersettings.ui" line="140"/>
         <source>Turn off monitor(s) after:</source>
-        <translation type="unfinished"></translation>
+        <translation>Apagar os monitores despois de:</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="97"/>
         <source>On Battery</source>
-        <translation type="unfinished"></translation>
+        <translation>Con batería</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="236"/>
         <source>Command to Turn off Monitor</source>
-        <translation type="unfinished"></translation>
+        <translation>Orde para apagar o monitor</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="242"/>
         <source>Recommended command for:</source>
-        <translation type="unfinished"></translation>
+        <translation>Orde recomendada para:</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="262"/>
         <source>On Wayland, usually handled by compositor and app</source>
-        <translation type="unfinished"></translation>
+        <translation>En Wayland, adoita xestionalo o compositor e a aplicación</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="265"/>
         <source>Disable idleness checks when fullscreen</source>
-        <translation type="unfinished"></translation>
+        <translation>Desactivar as comprobacións de inactividade cando estea a pantalla completa</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.cpp" line="99"/>
         <source>Set to minimum to disable</source>
-        <translation type="unfinished"></translation>
+        <translation>Establecer o valor mínimo para desactivar</translation>
     </message>
 </context>
 <context>
@@ -215,7 +215,7 @@
     <message>
         <location filename="../lidwatchersettings.ui" line="17"/>
         <source>Enable &amp;Lid Watcher</source>
-        <translation>Activar o supervisor da &amp;tapa</translation>
+        <translation>Activar o monitor da &amp;tapa</translation>
     </message>
     <message>
         <location filename="../lidwatchersettings.ui" line="29"/>
@@ -226,12 +226,12 @@
         <location filename="../lidwatchersettings.ui" line="41"/>
         <location filename="../lidwatchersettings.ui" line="122"/>
         <source>On Battery:</source>
-        <translation>Coa batería:</translation>
+        <translation>Con batería:</translation>
     </message>
     <message>
         <location filename="../lidwatchersettings.ui" line="49"/>
         <source>Nothing</source>
-        <translation>Non facer ren</translation>
+        <translation>Nada</translation>
     </message>
     <message>
         <location filename="../lidwatchersettings.ui" line="54"/>
@@ -252,12 +252,12 @@
         <location filename="../lidwatchersettings.ui" line="72"/>
         <location filename="../lidwatchersettings.ui" line="132"/>
         <source>On AC:</source>
-        <translation>Con corrente:</translation>
+        <translation>Con alimentación de CA:</translation>
     </message>
     <message>
         <location filename="../lidwatchersettings.ui" line="101"/>
         <source>When &amp;using external monitor</source>
-        <translation>Cando se &amp;utilice un monitor externo</translation>
+        <translation>Cando se &amp;use un monitor externo</translation>
     </message>
 </context>
 <context>
@@ -265,7 +265,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="37"/>
         <source>Power Management Settings</source>
-        <translation>Axustes da xestión de enerxía</translation>
+        <translation>Configuración da xestión da enerxía</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="43"/>
@@ -285,7 +285,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="64"/>
         <source>Power keys</source>
-        <translation type="unfinished"></translation>
+        <translation>Teclas de acendido</translation>
     </message>
 </context>
 <context>
@@ -293,32 +293,32 @@
     <message>
         <location filename="../powerkeyssettings.ui" line="14"/>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Formulario</translation>
     </message>
     <message>
         <location filename="../powerkeyssettings.ui" line="20"/>
         <source>Handle Power Keys</source>
-        <translation type="unfinished"></translation>
+        <translation>Xestionar as teclas de acendido</translation>
     </message>
     <message>
         <location filename="../powerkeyssettings.ui" line="26"/>
         <source>Power Key Action:</source>
-        <translation type="unfinished"></translation>
+        <translation>Acción da tecla de acendido:</translation>
     </message>
     <message>
         <location filename="../powerkeyssettings.ui" line="42"/>
         <source>Suspend Key Action:</source>
-        <translation type="unfinished"></translation>
+        <translation>Acción da tecla de suspensión:</translation>
     </message>
     <message>
         <location filename="../powerkeyssettings.ui" line="49"/>
         <source>Hibernate Key Action:</source>
-        <translation type="unfinished"></translation>
+        <translation>Acción da tecla de hibernación:</translation>
     </message>
     <message>
         <location filename="../powerkeyssettings.cpp" line="50"/>
         <source>Note: Under Wayland, power keys are configured by the compositor instead.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nota: en Wayland, as teclas de acendido configúranse no compositor.</translation>
     </message>
 </context>
 <context>
@@ -326,12 +326,12 @@
     <message>
         <location filename="../helpers.cpp" line="35"/>
         <source>Nothing</source>
-        <translation>Non facer ren</translation>
+        <translation>Nada</translation>
     </message>
     <message>
         <location filename="../helpers.cpp" line="38"/>
         <source>Ask</source>
-        <translation type="unfinished"></translation>
+        <translation>Preguntar</translation>
     </message>
     <message>
         <location filename="../helpers.cpp" line="42"/>
@@ -356,7 +356,7 @@
     <message>
         <location filename="../helpers.cpp" line="49"/>
         <source>Turn Off monitor(s)</source>
-        <translation>Apagar o(s) monitor(es)</translation>
+        <translation>Apagar os monitores</translation>
     </message>
 </context>
 </TS>
