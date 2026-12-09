@@ -8,11 +8,6 @@ project(lxqt-powermanagement)
 
 include(GNUInstallDirs)
 
-set(CMAKE_AUTOMOC ON)
-set(CMAKE_AUTOUIC ON)
-set(CMAKE_INCLUDE_CURRENT_DIR ON)
-set(CMAKE_POSITION_INDEPENDENT_CODE ON)
-
 option(UPDATE_TRANSLATIONS "Update source translation translations/*.ts files" OFF)
 
 set(LXQTBT_MINIMUM_VERSION "2.5.0")
