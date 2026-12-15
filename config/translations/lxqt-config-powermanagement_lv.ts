@@ -6,12 +6,12 @@
     <message>
         <location filename="../batterywatchersettings.ui" line="14"/>
         <source>Battery Watcher Settings</source>
-        <translation>Akumulatora pārrauga iestatījumi</translation>
+        <translation>Baterijas pārrauga iestatījumi</translation>
     </message>
     <message>
         <location filename="../batterywatchersettings.ui" line="26"/>
         <source>E&amp;nable Battery Watcher</source>
-        <translation>Iespējot akumulatora &amp;pārraugu</translation>
+        <translation>Iespējot baterijas &amp;pārraugu</translation>
     </message>
     <message>
         <location filename="../batterywatchersettings.ui" line="54"/>
@@ -86,13 +86,13 @@
         <location filename="../batterywatchersettings.cpp" line="45"/>
         <source>Battery with percentage and background</source>
         <comment>icons</comment>
-        <translation>Akumulators ar procentiem un fonu</translation>
+        <translation>Baterija ar procentiem un fonu</translation>
     </message>
     <message>
         <location filename="../batterywatchersettings.cpp" line="46"/>
         <source>Battery with percentage</source>
         <comment>icons</comment>
-        <translation>Akumulators ar procentiem</translation>
+        <translation>Baterija ar procentiem</translation>
     </message>
     <message>
         <location filename="../batterywatchersettings.cpp" line="127"/>
@@ -160,7 +160,7 @@
     <message>
         <location filename="../idlenesswatchersettings.ui" line="213"/>
         <source>On battery discharging </source>
-        <translation>Darbinot no akumulatora </translation>
+        <translation>Darbinot no baterijas </translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="26"/>
@@ -182,7 +182,7 @@
     <message>
         <location filename="../idlenesswatchersettings.ui" line="97"/>
         <source>On Battery</source>
-        <translation>No akumulatora</translation>
+        <translation>No baterijas</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="236"/>
@@ -226,7 +226,7 @@
         <location filename="../lidwatchersettings.ui" line="41"/>
         <location filename="../lidwatchersettings.ui" line="122"/>
         <source>On Battery:</source>
-        <translation>No akumulatora:</translation>
+        <translation>No baterijas:</translation>
     </message>
     <message>
         <location filename="../lidwatchersettings.ui" line="49"/>
@@ -270,7 +270,7 @@
     <message>
         <location filename="../mainwindow.cpp" line="43"/>
         <source>Battery</source>
-        <translation>Akumulators</translation>
+        <translation>Baterija</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="50"/>

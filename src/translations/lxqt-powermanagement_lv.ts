@@ -61,17 +61,17 @@
     <message>
         <location filename="../batteryhelper.cpp" line="82"/>
         <source>Personal Digital Assistant&apos;s battery</source>
-        <translation>Plaukstdatora akumulators</translation>
+        <translation>Plaukstdatora baterija</translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="84"/>
         <source>Uninterruptible Power Supply&apos;s battery</source>
-        <translation>Nepārtrauktās barošanas avota akumulators</translation>
+        <translation>Nepārtrauktās barošanas avota baterija</translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="86"/>
         <source>Primary battery</source>
-        <translation>Galvenais akumulators</translation>
+        <translation>Galvenā baterija</translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="88"/>
@@ -91,22 +91,22 @@
     <message>
         <location filename="../batteryhelper.cpp" line="94"/>
         <source>Camera battery</source>
-        <translation>Kameras akumulators</translation>
+        <translation>Kameras baterija</translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="96"/>
         <source>Phone battery</source>
-        <translation>Tālruņa akumulators</translation>
+        <translation>Tālruņa baterija</translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="98"/>
         <source>Monitor battery</source>
-        <translation>Monitora akumulators</translation>
+        <translation>Monitora baterija</translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="101"/>
         <source>Unknown battery</source>
-        <translation>Nezināms akumulators</translation>
+        <translation>Nezināma baterija</translation>
     </message>
     <message numerus="yes">
         <location filename="../batteryhelper.cpp" line="111"/>
@@ -147,7 +147,7 @@
     <message>
         <location filename="../batteryinfodialog.cpp" line="24"/>
         <source>Battery Info</source>
-        <translation>Akumulatora informācija</translation>
+        <translation>Baterijas informācija</translation>
     </message>
 </context>
 <context>
@@ -218,12 +218,12 @@
     <message>
         <location filename="../batterywatcher.cpp" line="48"/>
         <source>No battery!</source>
-        <translation>Nav akumulatora!</translation>
+        <translation>Nav baterijas!</translation>
     </message>
     <message>
         <location filename="../batterywatcher.cpp" line="49"/>
         <source>LXQt could not find data about any battery - monitoring disabled</source>
-        <translation>LXQt neatrada datus ne par vienu akumulatoru — pārraudzība atspējota</translation>
+        <translation>LXQt neatrada datus ne par vienu bateriju — pārraudzība atspējota</translation>
     </message>
     <message>
         <location filename="../batterywatcher.cpp" line="119"/>
