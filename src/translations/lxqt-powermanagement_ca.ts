@@ -11,7 +11,7 @@
     <message>
         <location filename="../batteryhelper.cpp" line="46"/>
         <source>Discharging</source>
-        <translation>S&apos;està descarregant</translation>
+        <translation>Es descarrega</translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="48"/>
@@ -21,7 +21,7 @@
     <message>
         <location filename="../batteryhelper.cpp" line="51"/>
         <source>Charging</source>
-        <translation>S&apos;està carregant</translation>
+        <translation>Es carrega</translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="60"/>
