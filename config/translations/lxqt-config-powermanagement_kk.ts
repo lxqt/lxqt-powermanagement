@@ -6,12 +6,12 @@
     <message>
         <location filename="../batterywatchersettings.ui" line="14"/>
         <source>Battery Watcher Settings</source>
-        <translation>Батарея бақылаушысының баптаулары</translation>
+        <translation>Батареяны бақылау баптаулары</translation>
     </message>
     <message>
         <location filename="../batterywatchersettings.ui" line="26"/>
         <source>E&amp;nable Battery Watcher</source>
-        <translation>Батарея бақылаушысын іс&amp;ке қосу</translation>
+        <translation>Батареяны бақылауды іс&amp;ке қосу</translation>
     </message>
     <message>
         <location filename="../batterywatchersettings.ui" line="54"/>
@@ -26,7 +26,7 @@
     <message>
         <location filename="../batterywatchersettings.ui" line="77"/>
         <source>Level is low at:</source>
-        <translation>Деңгейі келесіде төмен:</translation>
+        <translation>Төмен заряд шегі:</translation>
     </message>
     <message>
         <location filename="../batterywatchersettings.ui" line="90"/>
@@ -57,7 +57,7 @@
     <message>
         <location filename="../batterywatchersettings.ui" line="41"/>
         <source>When power is low then:</source>
-        <translation>Қуат төмен болғанда:</translation>
+        <translation>Заряд деңгейі төмен болғандағы әрекет:</translation>
     </message>
     <message>
         <location filename="../batterywatchersettings.ui" line="97"/>
@@ -110,7 +110,7 @@
     <message>
         <location filename="../idlenesswatchersettings.ui" line="17"/>
         <source>Enab&amp;le Idleness Watcher</source>
-        <translation>Әрекетсіздікті бақылаушыны іске қо&amp;су</translation>
+        <translation>Әрекетсіздікті бақылауды іске қо&amp;су</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="57"/>
@@ -122,18 +122,18 @@
     <message>
         <location filename="../idlenesswatchersettings.ui" line="150"/>
         <source>Enable Backlight Change</source>
-        <translation>Жарықтықты өзгертуді іске қосу</translation>
+        <translation>Артқы жарықты өзгертуді іске қосу</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="80"/>
         <location filename="../idlenesswatchersettings.ui" line="133"/>
         <source>Disabled</source>
-        <translation>Сөндірілген</translation>
+        <translation>Сөндірулі</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="159"/>
         <source>Backlight (%):</source>
-        <translation>Жарықтық (%):</translation>
+        <translation>Артқы жарық (%):</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="67"/>
@@ -141,7 +141,7 @@
         <location filename="../idlenesswatchersettings.ui" line="186"/>
         <location filename="../idlenesswatchersettings.cpp" line="92"/>
         <source>Minutes:Seconds</source>
-        <translation>Минут:Секунд</translation>
+        <translation>Минут:секунд</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="70"/>
@@ -150,22 +150,22 @@
         <location filename="../idlenesswatchersettings.ui" line="130"/>
         <location filename="../idlenesswatchersettings.ui" line="189"/>
         <source>mm:ss</source>
-        <translation>мм:сс</translation>
+        <translation>mm:ss</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="223"/>
         <source>Check backlight</source>
-        <translation>Жарықтықты тексеру</translation>
+        <translation>Артқы жарықты тексеру</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="213"/>
         <source>On battery discharging </source>
-        <translation>Батарея заряды таусылғанда </translation>
+        <translation>Батареядан қуат алғанда </translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="26"/>
         <source>On AC</source>
-        <translation>Желіден</translation>
+        <translation>Желіден қуат алғанда</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="38"/>
@@ -177,7 +177,7 @@
         <location filename="../idlenesswatchersettings.ui" line="87"/>
         <location filename="../idlenesswatchersettings.ui" line="140"/>
         <source>Turn off monitor(s) after:</source>
-        <translation>Монитор(лар)ды келесі уақыттан кейін сөндіру:</translation>
+        <translation>Мониторларды сөндіру кідірісі:</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="97"/>
@@ -192,12 +192,12 @@
     <message>
         <location filename="../idlenesswatchersettings.ui" line="242"/>
         <source>Recommended command for:</source>
-        <translation>Келесі үшін ұсынылатын команда:</translation>
+        <translation>Ұсынылатын команда:</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="262"/>
         <source>On Wayland, usually handled by compositor and app</source>
-        <translation>Wayland жүйесінде әдетте композитор мен қолданба арқылы өңделеді</translation>
+        <translation>Wayland ортасында әдетте композитор мен қолданба басқарады</translation>
     </message>
     <message>
         <location filename="../idlenesswatchersettings.ui" line="265"/>
@@ -207,7 +207,7 @@
     <message>
         <location filename="../idlenesswatchersettings.cpp" line="99"/>
         <source>Set to minimum to disable</source>
-        <translation>Сөндіру үшін минимумға орнатыңыз</translation>
+        <translation>Сөндіру үшін ең кіші мәнді орнатыңыз</translation>
     </message>
 </context>
 <context>
@@ -215,7 +215,7 @@
     <message>
         <location filename="../lidwatchersettings.ui" line="17"/>
         <source>Enable &amp;Lid Watcher</source>
-        <translation>Қақпақ бақылаушысын іс&amp;ке қосу</translation>
+        <translation>Қақпақ күйін бақылауды іс&amp;ке қосу</translation>
     </message>
     <message>
         <location filename="../lidwatchersettings.ui" line="29"/>
@@ -226,22 +226,22 @@
         <location filename="../lidwatchersettings.ui" line="41"/>
         <location filename="../lidwatchersettings.ui" line="122"/>
         <source>On Battery:</source>
-        <translation>Батареядан:</translation>
+        <translation>Батареядан қуат алғанда:</translation>
     </message>
     <message>
         <location filename="../lidwatchersettings.ui" line="49"/>
         <source>Nothing</source>
-        <translation>Ештеңе</translation>
+        <translation>Әрекетсіз</translation>
     </message>
     <message>
         <location filename="../lidwatchersettings.ui" line="54"/>
         <source>Suspend</source>
-        <translation>Күту режимі</translation>
+        <translation>Ұйықтату</translation>
     </message>
     <message>
         <location filename="../lidwatchersettings.ui" line="59"/>
         <source>Hibernate</source>
-        <translation>Гибернация</translation>
+        <translation>Гибернациялау</translation>
     </message>
     <message>
         <location filename="../lidwatchersettings.ui" line="64"/>
@@ -252,7 +252,7 @@
         <location filename="../lidwatchersettings.ui" line="72"/>
         <location filename="../lidwatchersettings.ui" line="132"/>
         <source>On AC:</source>
-        <translation>Желіден:</translation>
+        <translation>Желіден қуат алғанда:</translation>
     </message>
     <message>
         <location filename="../lidwatchersettings.ui" line="101"/>
@@ -293,7 +293,7 @@
     <message>
         <location filename="../powerkeyssettings.ui" line="14"/>
         <source>Form</source>
-        <translation>Форма</translation>
+        <translation>Пішін</translation>
     </message>
     <message>
         <location filename="../powerkeyssettings.ui" line="20"/>
@@ -308,17 +308,17 @@
     <message>
         <location filename="../powerkeyssettings.ui" line="42"/>
         <source>Suspend Key Action:</source>
-        <translation>Күту режимі пернесінің әрекеті:</translation>
+        <translation>Ұйықтату пернесінің әрекеті:</translation>
     </message>
     <message>
         <location filename="../powerkeyssettings.ui" line="49"/>
         <source>Hibernate Key Action:</source>
-        <translation>Гибернация пернесінің әрекеті:</translation>
+        <translation>Гибернациялау пернесінің әрекеті:</translation>
     </message>
     <message>
         <location filename="../powerkeyssettings.cpp" line="50"/>
         <source>Note: Under Wayland, power keys are configured by the compositor instead.</source>
-        <translation>Ескертпе: Wayland жүйесінде қуат пернелері оның орнына композитор арқылы бапталады.</translation>
+        <translation>Ескертпе: Wayland ортасында қуат пернелерін композитор баптауларынан реттеуге болады.</translation>
     </message>
 </context>
 <context>
@@ -326,7 +326,7 @@
     <message>
         <location filename="../helpers.cpp" line="35"/>
         <source>Nothing</source>
-        <translation>Ештеңе</translation>
+        <translation>Әрекетсіз</translation>
     </message>
     <message>
         <location filename="../helpers.cpp" line="38"/>
@@ -341,12 +341,12 @@
     <message>
         <location filename="../helpers.cpp" line="44"/>
         <source>Suspend</source>
-        <translation>Күту режимі</translation>
+        <translation>Ұйықтату</translation>
     </message>
     <message>
         <location filename="../helpers.cpp" line="45"/>
         <source>Hibernate</source>
-        <translation>Гибернация</translation>
+        <translation>Гибернациялау</translation>
     </message>
     <message>
         <location filename="../helpers.cpp" line="46"/>
@@ -356,7 +356,7 @@
     <message>
         <location filename="../helpers.cpp" line="49"/>
         <source>Turn Off monitor(s)</source>
-        <translation>Монитор(лар)ды сөндіру</translation>
+        <translation>Мониторларды сөндіру</translation>
     </message>
 </context>
 </TS>

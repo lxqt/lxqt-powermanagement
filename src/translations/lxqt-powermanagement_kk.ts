@@ -11,7 +11,7 @@
     <message>
         <location filename="../batteryhelper.cpp" line="46"/>
         <source>Discharging</source>
-        <translation>Заряд беруде</translation>
+        <translation>Заряды таусылуда</translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="48"/>
@@ -61,7 +61,7 @@
     <message>
         <location filename="../batteryhelper.cpp" line="82"/>
         <source>Personal Digital Assistant&apos;s battery</source>
-        <translation>Жеке сандық көмекшінің батареясы</translation>
+        <translation>Жеке цифрлық көмекшінің батареясы</translation>
     </message>
     <message>
         <location filename="../batteryhelper.cpp" line="84"/>
@@ -132,7 +132,7 @@
     <message>
         <location filename="../batteryhelper.cpp" line="122"/>
         <source>to full %1</source>
-        <translation>толық болғанша %1</translation>
+        <translation>толық зарядталуына %1 қалды</translation>
     </message>
 </context>
 <context>
@@ -173,7 +173,7 @@
     <message>
         <location filename="../batteryinfoframe.ui" line="90"/>
         <source>Energy Full Design:</source>
-        <translation>Толық сыйымдылығы (жоспарланған):</translation>
+        <translation>Толық сыйымдылығы (жобалық):</translation>
     </message>
     <message>
         <location filename="../batteryinfoframe.ui" line="107"/>
@@ -183,12 +183,12 @@
     <message>
         <location filename="../batteryinfoframe.ui" line="124"/>
         <source>Energy Now:</source>
-        <translation>Ағымдағы қуаты:</translation>
+        <translation>Қалған энергия:</translation>
     </message>
     <message>
         <location filename="../batteryinfoframe.ui" line="141"/>
         <source>Energy rate:</source>
-        <translation>Қуат деңгейі:</translation>
+        <translation>Тұтыну қуаты:</translation>
     </message>
     <message>
         <location filename="../batteryinfoframe.ui" line="165"/>
@@ -221,7 +221,7 @@
     <message>
         <location filename="../batterywatcher.cpp" line="49"/>
         <source>LXQt could not find data about any battery - monitoring disabled</source>
-        <translation>LXQt ешқандай батарея туралы дерек таба алмады - бақылау сөндірілген</translation>
+        <translation>LXQt батарея туралы дерек таба алмады - бақылау сөндірілді</translation>
     </message>
     <message>
         <location filename="../batterywatcher.cpp" line="119"/>
@@ -284,17 +284,17 @@
     <message>
         <location filename="../powerbutton.cpp" line="72"/>
         <source>Power off key action</source>
-        <translation>Қуатты өшіру пернесінің әрекеті</translation>
+        <translation>Сөндіру пернесінің әрекеті</translation>
     </message>
     <message>
         <location filename="../powerbutton.cpp" line="79"/>
         <source>Suspend key action</source>
-        <translation>Күту режимі пернесінің әрекеті</translation>
+        <translation>Ұйықтату пернесінің әрекеті</translation>
     </message>
     <message>
         <location filename="../powerbutton.cpp" line="86"/>
         <source>Hibernate key action</source>
-        <translation>Ұйқы режимі пернесінің әрекеті</translation>
+        <translation>Гибернациялау пернесінің әрекеті</translation>
     </message>
 </context>
 <context>
@@ -308,8 +308,8 @@
         <location filename="../powermanagementd.cpp" line="116"/>
         <source>You are running LXQt Power Management for the first time.
 You can configure it from settings... </source>
-        <translation>Сіз LXQt қуатты басқару бағдарламасын бірінші рет іске қосып тұрсыз.
-Оны баптаулардан баптауға болады... </translation>
+        <translation>LXQt қуатты басқару қызметі алғаш рет іске қосылды.
+Оны баптаулар терезесінде реттеуге болады... </translation>
     </message>
     <message>
         <location filename="../powermanagementd.cpp" line="117"/>
@@ -352,13 +352,13 @@ You can configure it from settings... </source>
     <message>
         <location filename="../trayicon.cpp" line="99"/>
         <source>Pause idleness checks</source>
-        <translation>Әрекетсіздікті тексеруді кідірту</translation>
+        <translation>Әрекетсіздікті тексеруді уақытша тоқтату</translation>
     </message>
     <message>
         <location filename="../trayicon.cpp" line="107"/>
         <location filename="../trayicon.cpp" line="199"/>
         <source>About</source>
-        <translation>Туралы</translation>
+        <translation>Бағдарлама туралы</translation>
     </message>
     <message>
         <location filename="../trayicon.cpp" line="109"/>
@@ -378,12 +378,12 @@ You can configure it from settings... </source>
     <message>
         <location filename="../trayicon.cpp" line="218"/>
         <source>LXQt Power Management info</source>
-        <translation>LXQt қуатты басқару ақпараты</translation>
+        <translation>LXQt қуатты басқару қызметі туралы ақпарат</translation>
     </message>
     <message>
         <location filename="../trayicon.cpp" line="219"/>
         <source>The LXQt Power Management tray icon can be (re)enabled in &lt;i&gt;lxqt-config-powermanagement&lt;/i&gt;</source>
-        <translation>LXQt қуатты басқарудың жүйелік трей таңбашасын &lt;i&gt;lxqt-config-powermanagement&lt;/i&gt; ішінде (қайта) іске қосуға болады</translation>
+        <translation>LXQt қуатты басқару қызметінің жүйелік трейдегі таңбашасын &lt;i&gt;lxqt-config-powermanagement&lt;/i&gt; арқылы (қайта) іске қосуға болады</translation>
     </message>
     <message>
         <location filename="../trayicon.cpp" line="221"/>
